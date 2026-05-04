@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Urban Baggy Jeans Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <nav>
+      <h2>Urban Jeans</h2>
+
+      <input id="search" placeholder="Search jeans..." />
+
+      <div>
+        <button onclick="toggleCart()">
+          🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+        <button onclick="toggleWish()">❤️</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h1>Premium Baggy Jeans Store</h1>
+      <p>Streetwear fashion for modern style</p>
+    </section>
+
+    <section id="productGrid" class="grid"></section>
+
+    <!-- CART -->
+    <div id="cartPanel" class="panel">
+      <h2>Your Cart</h2>
+      <div id="cartItems"></div>
+      <button onclick="checkout()">Checkout WhatsApp</button>
+    </div>
+
+    <!-- WISHLIST -->
+    <div id="wishPanel" class="panel">
+      <h2>Wishlist</h2>
+      <div id="wishItems"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
